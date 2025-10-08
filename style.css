@@ -1,0 +1,66 @@
+body {
+  background-color: #fff;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+/* NAVIGATION */
+.nav-link {
+  color: #333 !important;
+  font-weight: 500;
+}
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+/* HERO */
+.hero-img,
+.banner-box,
+.image-box,
+.card-img,
+.event-box {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #777;
+  font-weight: bold;
+  background-color: #f8f9fa;
+}
+
+/* FOOTER */
+footer {
+  background-color: #111;
+  color: #ccc;
+  padding: 50px 0;
+}
+.footer-link {
+  color: #ccc;
+  text-decoration: none;
+}
+.footer-link:hover {
+  text-decoration: underline;
+}
+.footer-icon {
+  color: #fff;
+  margin-right: 10px;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+.footer-icon:hover {
+  opacity: 0.7;
+}
+
+.calendar .banner-box,
+.calendar .image-box {
+  height: 250px;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  .calendar .banner-box,
+  .calendar .image-box {
+    height: 200px;
+  }
+}
